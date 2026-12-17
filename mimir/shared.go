@@ -94,6 +94,11 @@ func rulesGroupPath(namespace, name string) string {
 	return "/config/v1/rules/" + url.PathEscape(namespace) + "/" + url.PathEscape(name)
 }
 
+// rulesPath is the ruler-API path of a tenant's rule groups in every namespace.
+func rulesPath() string {
+	return "/config/v1/rules"
+}
+
 // rulesNamespacePath builds the namespace-only ruler-API path used by create/update (the
 // group name travels in the request body there), with the namespace segment escaped.
 func rulesNamespacePath(namespace string) string {

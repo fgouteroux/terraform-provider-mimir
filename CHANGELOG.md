@@ -6,6 +6,15 @@ GoReleaser already produces a per-release list of commit subjects. This file exi
 what that list cannot convey: behaviour that changes under an unchanged configuration,
 and the reason a fix matters. Entries follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- `mimir_rule_groups` data source, listing a tenant's rule groups, in every namespace or in
+  one, with each one's type (`alerting`, `recording` or `mixed`) and its rule count: the
+  names `mimir_rule_group_alerting` and `mimir_rule_group_recording` read. A tenant or a
+  namespace without rule groups is an empty list, not an error.
+
 ## [1.2.0] - 2026-11-17
 
 Aligns the provider with Mimir 3.2, moves most of the errors Mimir reports on upload to plan
