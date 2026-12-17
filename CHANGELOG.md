@@ -6,7 +6,10 @@ GoReleaser already produces a per-release list of commit subjects. This file exi
 what that list cannot convey: behaviour that changes under an unchanged configuration,
 and the reason a fix matters. Entries follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.3.0] - 2026-12-17
+
+Adds the `mimir_rule_groups` data source, so a tenant's rule groups can be read without
+knowing their names first.
 
 ### Added
 
