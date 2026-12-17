@@ -173,6 +173,7 @@ func Provider(version string) func() *schema.Provider {
 				"mimir_alertmanager_config":      dataSourcemimirAlertmanagerConfig(),
 				"mimir_rule_group_alerting":      dataSourcemimirRuleGroupAlerting(),
 				"mimir_rule_group_recording":     dataSourcemimirRuleGroupRecording(),
+				"mimir_rule_groups":              dataSourcemimirRuleGroups(),
 				"mimir_distributor_tenant_stats": dataSourcemimirDistributorTenantStats(),
 				"mimir_tenant_limits":            dataSourcemimirTenantLimits(),
 			},
